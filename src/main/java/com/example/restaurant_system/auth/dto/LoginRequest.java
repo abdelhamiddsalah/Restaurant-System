@@ -1,11 +1,11 @@
-package com.example.restaurant_system.user.dto;
+package com.example.restaurant_system.auth.dto;
 
 import jakarta.validation.constraints.NotBlank;
 
 public record LoginRequest(
 
-        @NotBlank(message = "Username is required")
-        String username,
+        @NotBlank(message = "Username or email is required")
+        String usernameOrEmail,
 
         @NotBlank(message = "Password is required")
         String password

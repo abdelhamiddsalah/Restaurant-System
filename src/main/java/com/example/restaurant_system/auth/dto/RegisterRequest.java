@@ -1,4 +1,4 @@
-package com.example.restaurant_system.user.entity;
+package com.example.restaurant_system.auth.dto;
 
 import com.example.restaurant_system.user.role.Role;
 import jakarta.validation.constraints.Email;
@@ -17,8 +17,6 @@ public record RegisterRequest(
 
         @NotBlank(message = "Password is required")
         @Size(min = 8, message = "Password must be at least 8 characters")
-        String password,
-
-        Role role
+        String password
 
 ) {}

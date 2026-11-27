@@ -1,7 +1,7 @@
 
 package com.example.restaurant_system.reviews.service;
 
-import com.example.restaurant_system.common.exception.ResourceNotFoundException;
+import com.example.restaurant_system.exception.ResourceNotFoundException;
 import com.example.restaurant_system.restaurant.document.Restaurant;
 import com.example.restaurant_system.restaurant.document.Review;
 import com.example.restaurant_system.restaurant.repository.RestaurantRepository;
